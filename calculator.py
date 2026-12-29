@@ -28,3 +28,5 @@ elif choice == 4:
 
 else:
     print("Invalid choice")
+print("Calculator updated using GitHub")
+print("New calculator version")
